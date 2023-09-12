@@ -21,17 +21,17 @@
 * I want to be able to view all of the playlists that I have created
 * I could update a playlist like changing the name, add a song to that playlist and also remove a song from that playlist
 * I could delete a whole playlist if I wanted to
-## SONGS
+# SONGS
 * As a logged in user, I want to be able to upload a song
 * I can update the song that I have uploaded, such as change the name, or change the genre
 * I want to be able to see all of the songs on the website
 * I can remove any songs that uploaded by me
-## LIKES
+# LIKES
 * As a user, I want to be able to like or unlike a song
 * As a logged in user, I expected to have a like button so that if I click it meaning the song has been liked, and when the button is clicked again is to unlike that song.
 * I would be able to see how many likes that songs get
 * If I am not logged in, I can't press the like button
-## COMMENTS
+# COMMENTS
 * As a logged in user, I can comment on any songs on the website
 * I am able to edit comments that I have made
 * I can delete any comments that I have made 
